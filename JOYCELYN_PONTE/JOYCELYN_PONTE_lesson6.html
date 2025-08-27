@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head></head>
+<body>
+   <fieldset>
+    <legend>Personal Information</legend>
+    
+   <label for="fullname">Full Name:</label>
+    <input type="fullname" 
+         id="fullname"
+         name="fullname" required><br>
+    
+
+    <label for="email">Email Address:</label>
+    <input type="email" 
+           id="email"
+           name="email" required><br>
+
+    <label for="birthdate">Birth Date:</label>
+    <input type="date" 
+           id="birthdate"
+           name="birtdate" required><br>
+    </fieldset>
+    <fieldset>
+    <legend>Account Details</legend>
+    <label for="username">Username:</label>
+    <input type="password" 
+         id="username"
+         name="username" required><br>
+
+    <label for="password">Password:</label>
+    <input type="password" 
+           id="password" 
+           name="password" required><br>
+    </fieldset>
+    <fieldset>
+    <legend>Preferences</legend>
+    <label for="subscriptionplan">Subscription Plan</label>
+    <select id="subscriptionplan" name="subscriptionpan">
+    <option value=""></option>
+    <option value="free">Free</option>
+    <option value="basic">Basic</option>
+    <option value="premium">Premium</option></select><br><br>
+    
+
+    <legend>Notification Preferences:</legend>
+     <input type="checkbox"  id="email" name="notificationpreferences" value="email" required>  
+     <label for="email">Email</label>
+     <input type="checkbox"  id="sms" name="notificationpreferences" value="sms" required> 
+     <label for="sms">SMS</label>
+     <input type="checkbox"  id="pushnotification" name="notificationpreferences" value="pushnotification" required> 
+     <label for="pushnotification">Push Notification</label>
+     </fieldset>
+     
+    <fieldset>
+    <legend>Additional Information</legend>
+     <label for="briefbio">Brief Bio:</label>
+       <textarea id="briefbio" name="briefbio" rows="5" cols="30">
+       </textarea><br><br>
+    
+
+     <legend>How did you hear about us?<br></legend>
+     <input type="radio"  id="socialmedia" name="plan" value="socialmedia" required>  
+     <label for="socialmedia">Social Media</label>
+
+     <input type="radio"  id="friend" name="plan" value="friend" required> 
+     <label for="friend">Friend</label>
+
+     <input type="radio"  id="searchengine" name="plan" value="searchengine" required>  
+     <label for="searchengine">Search Engine</label>
+     
+     <input type="radio"  id="others" name="plan" value="others" required>  
+     <label for="others">Others</label>
+     </fieldset>
+     <br>  
+     <button>Clear Form</button>
+     <button>Register</button>
+     
+
+</body>
+</html>
